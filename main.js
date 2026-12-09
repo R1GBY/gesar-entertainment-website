@@ -20,10 +20,10 @@
     { name: 'Ziya Kutay Katlandur', role: { en: 'UI Designer', tr: 'Arayüz Tasarımcısı' }, photo: null },
   ];
   const STR = {
-    en: { emailPh: 'your@email.com', subscribe: 'Subscribe', subscribed: 'Subscribed. Thank you.', topic: 'Topic', name: 'Name', email: 'Email', message: 'Message', send: 'Send', sentLabel: 'Thank you', sentMsg: 'Message sent. We will reply by email.', sending: 'Sending…', subscribeError: 'Something went wrong. Please try again.', sendError: 'Something went wrong. Please try again, or write to info@gesarentertainment.me.', portrait: 'Portrait', onThisPage: 'On this page', openFull: 'Open full size',
-      heroMap: 'The continent of Aldenmere as shown on the main menu of the game', realmsMap: 'In-game screenshot: the whole continent in the political map mode, with realm names and army counts' },
-    tr: { emailPh: 'eposta@adresiniz.com', subscribe: 'Abone ol', subscribed: 'Abone oldunuz. Teşekkürler.', topic: 'Konu', name: 'Ad', email: 'E-posta', message: 'Mesaj', send: 'Gönder', sentLabel: 'Teşekkürler', sentMsg: 'Mesajınız gönderildi. E-postayla yanıt vereceğiz.', sending: 'Gönderiliyor…', subscribeError: 'Bir sorun oluştu. Lütfen tekrar deneyin.', sendError: 'Bir sorun oluştu. Lütfen tekrar deneyin ya da info@gesarentertainment.me adresine yazın.', portrait: 'Portre', onThisPage: 'Bu sayfada', openFull: 'Tam boyutta aç',
-      heroMap: 'Oyunun ana menüsünde göründüğü hâliyle Aldenmere kıtası', realmsMap: 'Oyun içi ekran görüntüsü: siyasi harita modunda kıtanın tamamı; ülke adları ve ordu sayılarıyla' },
+    en: { emailPh: 'your@email.com', subscribe: 'Subscribe', subscribed: 'Subscribed. Thank you.', topic: 'Topic', name: 'Name', email: 'Email', message: 'Message', send: 'Send', sentLabel: 'Thank you', sentMsg: 'Message sent. We will reply by email.', sending: 'Sending…', subscribeError: 'Something went wrong. Please try again.', sendError: 'Something went wrong. Please try again, or write to info@gesarentertainment.me.', portrait: 'Portrait', openFull: 'Open full size',
+      heroContinent: 'In-game view: the whole continent of Aldenmere from high above, its realms in their colours', realmsMap: 'In-game screenshot: the whole continent in the political map mode, with realm names and army counts' },
+    tr: { emailPh: 'eposta@adresiniz.com', subscribe: 'Abone ol', subscribed: 'Abone oldunuz. Teşekkürler.', topic: 'Konu', name: 'Ad', email: 'E-posta', message: 'Mesaj', send: 'Gönder', sentLabel: 'Teşekkürler', sentMsg: 'Mesajınız gönderildi. E-postayla yanıt vereceğiz.', sending: 'Gönderiliyor…', subscribeError: 'Bir sorun oluştu. Lütfen tekrar deneyin.', sendError: 'Bir sorun oluştu. Lütfen tekrar deneyin ya da info@gesarentertainment.me adresine yazın.', portrait: 'Portre', openFull: 'Tam boyutta aç',
+      heroContinent: 'Oyun içi görünüm: yukarıdan Aldenmere kıtasının tamamı; ülkeler kendi renkleriyle', realmsMap: 'Oyun içi ekran görüntüsü: siyasi harita modunda kıtanın tamamı; ülke adları ve ordu sayılarıyla' },
   };
   // In-game screenshots from the current build: assets/<file>-960.webp and -1920.webp. The first one is shown large.
   const SHOTS = [
@@ -75,7 +75,7 @@
     const i = state.lang === 'en' ? 3 : 4;
     $('#realm-list').innerHTML = REALMS.map((r, n) => `
       <li><button type="button" data-realm="${n}" style="--realm:${r[1]};--realm-fg:${r[2]}">
-        <span class="r-name" lang="${'tr'}">${esc(r[0])}</span>
+        <span class="r-name" lang="tr">${esc(r[0])}</span>
         <span class="r-type">${esc(r[i][0])}</span>
       </button></li>`).join('');
     $('#realm-desc').innerHTML = REALMS.map(r => `<p>${esc(r[i][1])}</p>`).join('');
