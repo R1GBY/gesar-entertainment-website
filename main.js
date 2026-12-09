@@ -20,9 +20,9 @@
     { name: 'Ziya Kutay Katlandur', role: { en: 'UI Designer', tr: 'Arayüz Tasarımcısı' }, photo: null },
   ];
   const STR = {
-    en: { emailPh: 'your@email.com', subscribe: 'Subscribe', subscribed: 'Subscribed. Thank you.', topic: 'Topic', name: 'Name', email: 'Email', message: 'Message', send: 'Send', sentLabel: 'Thank you', sentMsg: 'Message sent. We will reply by email.', sending: 'Sending…', subscribeError: 'Something went wrong. Please try again.', sendError: 'Something went wrong. Please try again, or write to info@gesarentertainment.me.', portrait: 'Portrait', openFull: 'Open full size',
+    en: { emailPh: 'your@email.com', subscribe: 'Subscribe', subscribed: 'Subscribed. Thank you.', topic: 'Topic', name: 'Name', email: 'Email', message: 'Message', send: 'Send', sentLabel: 'Thank you', sentMsg: 'Message sent. We will reply by email.', sending: 'Sending…', subscribeError: 'Something went wrong. Please try again.', sendError: 'Something went wrong. Please try again, or write to gesarentertainment@gmail.com.', portrait: 'Portrait', openFull: 'Open full size',
       heroContinent: 'In-game view: the whole continent of Aldenmere from high above, its realms in their colours', realmsMap: 'In-game screenshot: the whole continent in the political map mode, with realm names and army counts' },
-    tr: { emailPh: 'eposta@adresiniz.com', subscribe: 'Abone ol', subscribed: 'Abone oldunuz. Teşekkürler.', topic: 'Konu', name: 'Ad', email: 'E-posta', message: 'Mesaj', send: 'Gönder', sentLabel: 'Teşekkürler', sentMsg: 'Mesajınız gönderildi. E-postayla yanıt vereceğiz.', sending: 'Gönderiliyor…', subscribeError: 'Bir sorun oluştu. Lütfen tekrar deneyin.', sendError: 'Bir sorun oluştu. Lütfen tekrar deneyin ya da info@gesarentertainment.me adresine yazın.', portrait: 'Portre', openFull: 'Tam boyutta aç',
+    tr: { emailPh: 'eposta@adresiniz.com', subscribe: 'Abone ol', subscribed: 'Abone oldunuz. Teşekkürler.', topic: 'Konu', name: 'Ad', email: 'E-posta', message: 'Mesaj', send: 'Gönder', sentLabel: 'Teşekkürler', sentMsg: 'Mesajınız gönderildi. E-postayla yanıt vereceğiz.', sending: 'Gönderiliyor…', subscribeError: 'Bir sorun oluştu. Lütfen tekrar deneyin.', sendError: 'Bir sorun oluştu. Lütfen tekrar deneyin ya da gesarentertainment@gmail.com adresine yazın.', portrait: 'Portre', openFull: 'Tam boyutta aç',
       heroContinent: 'Oyun içi görünüm: yukarıdan Aldenmere kıtasının tamamı; ülkeler kendi renkleriyle', realmsMap: 'Oyun içi ekran görüntüsü: siyasi harita modunda kıtanın tamamı; ülke adları ve ordu sayılarıyla' },
   };
   // In-game screenshots from the current build: assets/<file>-960.webp and -1920.webp. The first one is shown large.
@@ -44,7 +44,7 @@
   };
   const TOPICS = { en: ['Press', 'Business', 'Jobs', 'Community'], tr: ['Basın', 'İş birliği', 'Kariyer', 'Topluluk'] };
   const channels = lang => [
-    { k: lang === 'en' ? 'Email' : 'E-posta', lang, v: 'info@gesarentertainment.me', href: 'mailto:info@gesarentertainment.me' },
+    { k: lang === 'en' ? 'Email' : 'E-posta', lang, v: 'gesarentertainment@gmail.com', href: 'mailto:gesarentertainment@gmail.com' },
     { k: 'Discord', lang: 'en', v: '[ Discord invite ]', href: '#' },
     { k: 'X', lang: 'en', v: '@bellumomnium_', href: 'https://x.com/bellumomnium_' },
     { k: 'Reddit', lang: 'en', v: 'r/BellumOmnium_TR', href: 'https://www.reddit.com/r/BellumOmnium_TR/' },
@@ -229,7 +229,7 @@
   realmList.addEventListener('mouseover', pickRealm);
   realmList.addEventListener('focusin', pickRealm);
 
-  // Form submissions are emailed to info@gesarentertainment.me via Web3Forms.
+  // Form submissions are emailed to gesarentertainment@gmail.com via Web3Forms.
   // The access key is public by design (it only allows sending to the registered address).
   const WEB3FORMS_KEY = 'e936a78e-01ae-4d6f-85fd-e691e0b77c64';
   async function sendToWeb3Forms(fields) {

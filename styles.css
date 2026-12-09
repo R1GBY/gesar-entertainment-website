@@ -126,7 +126,6 @@ html[data-lang="en"] .tr, html[data-lang="tr"] .en { display: none !important; }
 .hx-logo { display: flex; align-items: center; gap: 3.5%; width: 100%; }
 .hx-emblem { flex: 0 0 auto; width: 23.5%; height: auto; }
 .hx-name { flex: 0 1 auto; width: 73%; min-width: 0; height: auto; }
-.hx-line { font-family: var(--label); font-weight: 600; font-size: clamp(21px, 1.7vw, 26px); line-height: 1.25; color: var(--text); text-wrap: balance; }
 
 .hx-b { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); background: linear-gradient(to bottom, #3F4F5C 0%, #2D4252 45%, #1B3345 100%); }
 .hb-map { position: absolute; top: 0; bottom: 0; right: -6vw; width: 82vw; display: flex; align-items: center; pointer-events: none;
@@ -143,7 +142,6 @@ html[data-lang="en"] .tr, html[data-lang="tr"] .en { display: none !important; }
 .hx-b .hx-logo { flex-direction: column; gap: clamp(12px, 2vh, 22px); }
 .hx-b .hx-emblem { width: auto; height: clamp(120px, 19vh, 190px); }
 .hx-b .hx-name { width: 100%; }
-.hx-b .hx-line { text-align: center; }
 .hx-b .hx-ctas { display: grid; width: 100%; }
 
 @media (max-width: 1000px) {
@@ -153,7 +151,6 @@ html[data-lang="en"] .tr, html[data-lang="tr"] .en { display: none !important; }
   .hx { --hx-h: clamp(520px, calc(100svh - 94px), 1000px); }
 }
 @media (max-width: 900px) {
-  .hx-line { text-align: center; width: 100%; }
   .hx-logo { max-width: 460px; margin: 0 auto; }
 
 
