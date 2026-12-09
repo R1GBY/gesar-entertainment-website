@@ -2,15 +2,15 @@
   'use strict';
 
   const REALMS = [
-    ['Ebedi Nizam', '#5E5680', '#fff', ['Elf Empire', 'Elves made near-immortal by an ancient ritual. They once ruled the whole continent and now hold a dwindling empire behind the Great Mountains.'], ['Elf İmparatorluğu', 'Kadim bir ritüelle neredeyse ölümsüzleşmiş elfler. Bir zamanlar tüm kıtaya hükmettiler; şimdi Yüce Dağlar\'ın ardında giderek eriyen bir imparatorluğu ellerinde tutuyorlar.']],
-    ['Kızıl Misak', '#A0503A', '#fff', ['Dwarven Realm', 'The Crimson Pact: dwarves of the iron mountains, zealots of the Crimson Fungus, who claim every iron vein and wall their conquests with the Walls of Barzar.'], ['Cüce Devleti', 'Demir dağlarının cüceleri; Kızıl Fungus\'u kutsal sayar, her demir damarında hak iddia eder ve fetihlerini Barzar Surları\'yla çevirirler.']],
+    ['Riwerant', '#5E5680', '#fff', ['Elf Empire', 'Elves made near-immortal by an ancient ritual. They once ruled the whole continent and now hold a dwindling empire behind the Great Mountains.'], ['Elf İmparatorluğu', 'Kadim bir ritüelle neredeyse ölümsüzleşmiş elfler. Bir zamanlar tüm kıtaya hükmettiler; şimdi Yüce Dağlar\'ın ardında giderek eriyen bir imparatorluğu ellerinde tutuyorlar.']],
+    ['Barugun', '#A0503A', '#fff', ['Dwarven Realm', 'Dwarves of the iron mountains, zealots of the Crimson Fungus, who claim every iron vein and wall their conquests with the Walls of Barzar.'], ['Cüce Devleti', 'Demir dağlarının cüceleri; Kızıl Fungus\'u kutsal sayar, her demir damarında hak iddia eder ve fetihlerini Barzar Surları\'yla çevirirler.']],
     ['Durem Kawir', '#8F5F68', '#fff', ['Kelruna Kingdom', 'The giant insect kingdom of the Kelruna in the east, bound to its Queen\'s pheromones. It colonises rather than conquers and grows its buildings as living flesh.'], ['Kelruna Krallığı', 'Kelrunaların, kraliçelerinin feromonlarına bağlı doğudaki dev böcek krallığı. Fethetmek yerine kolonileştirir, binalarını canlı et olarak büyütür.']],
-    ['Dalgakıran Sendikası', '#C9A548', '#141210', ['Amphibian Republic', 'The Breakwater Syndicate: an oligarchic republic of the coastal marshes that wants to own the continent\'s shipping. Your rank is the number of galleons you can launch.'], ['Amfibi Cumhuriyeti', 'Kıtanın deniz ticaretini tekeline almak isteyen kıyı bataklıklarının oligarşik cumhuriyeti. Toplumdaki yerinizi denize indirebildiğiniz kalyon sayısı belirler.']],
-    ['Henâru', '#9DA661', '#141210', ['Henâru Realm', 'The four-armed Henâtirû of the northern plateau. They shun conquest, read fate in the stars from obsidian ziggurats and host the continent\'s great pilgrimage.'], ['Henâru Diyarı', 'Kuzey platosunun dört kollu Henâtirû\'su. Fetihten kaçınır, obsidyen zigguratlarından yıldızlarda kaderi okur ve kıtanın büyük haccına ev sahipliği yaparlar.']],
-    ['Dergâh-ı Vâhid', '#4E6B50', '#fff', ['Human Empire · Rule', 'The imperial seat of the humans. It holds political power over four quarrelling kingdoms bound by a shared, ever-growing pantheon.'], ['İnsan İmparatorluğu · Yönetim', 'İnsanların imparatorluk merkezi. Ortak ve sürekli büyüyen bir panteonla birbirine bağlı, kavgacı dört krallığın siyasi yönetimini elinde tutar.']],
-    ['Bedregân', '#5F5F8A', '#fff', ['Human Kingdom · Trade', 'The empire\'s merchant kingdom. It favours peace and trade with loyal brethren abroad, and pulls against its warlike neighbours.'], ['İnsan Krallığı · Ticaret', 'İmparatorluğun tüccar krallığı. Barışı ve sınır ötesindeki vefalı kardeşlerle ticareti savunur, savaşçı komşularına direnir.']],
-    ['Kavm-i Hezâr-Mâbud', '#B4CBA8', '#141210', ['Human Kingdom · Military', 'The people of a thousand gods and the empire\'s sword-arm. It takes in the gods of every land it reaches and wants many more.'], ['İnsan Krallığı · Askeriye', 'Bin tanrının kavmi, imparatorluğun kılıç kolu. Ulaştığı her diyarın tanrılarını panteona katar ve daha fazlasını ister.']],
-    ['Seng-i Bîdâr', '#8DB8B0', '#141210', ['Human Kingdom · Labour', 'The labouring backbone of the human empire, whose hands raise its cities and work its lands.'], ['İnsan Krallığı · Emek', 'İnsan imparatorluğunun emekçi omurgası; şehirlerini onun elleri yükseltir, topraklarını onun elleri işler.']],
+    ['Breakwater Syndicate', '#C9A548', '#141210', ['Amphibian Republic', 'An oligarchic republic of the coastal marshes that wants to own the continent\'s shipping. Your rank is the number of galleons you can launch.'], ['Amfibi Cumhuriyeti', 'Kıtanın deniz ticaretini tekeline almak isteyen kıyı bataklıklarının oligarşik cumhuriyeti. Toplumdaki yerinizi denize indirebildiğiniz kalyon sayısı belirler.']],
+    ['Henaru', '#9DA661', '#141210', ['Henaru Realm', 'The four-armed Henaru of the northern plateau. They shun conquest, read fate in the stars from obsidian ziggurats and host the continent\'s great pilgrimage.'], ['Henaru Diyarı', 'Kuzey platosunun dört kollu Henaruları. Fetihten kaçınır, obsidyen zigguratlarından yıldızlarda kaderi okur ve kıtanın büyük haccına ev sahipliği yaparlar.']],
+    ['Tegeril', '#4E6B50', '#fff', ['Human Empire · Rule', 'The imperial seat of the humans. It holds political power over four quarrelling kingdoms bound by a shared, ever-growing pantheon.'], ['İnsan İmparatorluğu · Yönetim', 'İnsanların imparatorluk merkezi. Ortak ve sürekli büyüyen bir panteonla birbirine bağlı, kavgacı dört krallığın siyasi yönetimini elinde tutar.']],
+    ['Luguren', '#5F5F8A', '#fff', ['Human Kingdom · Trade', 'The empire\'s merchant kingdom. It favours peace and trade with loyal brethren abroad, and pulls against its warlike neighbours.'], ['İnsan Krallığı · Ticaret', 'İmparatorluğun tüccar krallığı. Barışı ve sınır ötesindeki vefalı kardeşlerle ticareti savunur, savaşçı komşularına direnir.']],
+    ['Remelwi', '#B4CBA8', '#141210', ['Human Kingdom · Military', 'The people of a thousand gods and the empire\'s sword-arm. It takes in the gods of every land it reaches and wants many more.'], ['İnsan Krallığı · Askeriye', 'Bin tanrının kavmi, imparatorluğun kılıç kolu. Ulaştığı her diyarın tanrılarını panteona katar ve daha fazlasını ister.']],
+    ['Nidenal', '#8DB8B0', '#141210', ['Human Kingdom · Labour', 'The labouring backbone of the human empire, whose hands raise its cities and work its lands.'], ['İnsan Krallığı · Emek', 'İnsan imparatorluğunun emekçi omurgası; şehirlerini onun elleri yükseltir, topraklarını onun elleri işler.']],
   ];
   // Set `photo` to an image path (e.g. 'assets/team/oguz.jpg') to replace the placeholder.
   const TEAM = [
@@ -75,7 +75,7 @@
     const i = state.lang === 'en' ? 3 : 4;
     $('#realm-list').innerHTML = REALMS.map((r, n) => `
       <li><button type="button" data-realm="${n}" style="--realm:${r[1]};--realm-fg:${r[2]}">
-        <span class="r-name" lang="tr">${esc(r[0])}</span>
+        <span class="r-name" lang="en">${esc(r[0])}</span>
         <span class="r-type">${esc(r[i][0])}</span>
       </button></li>`).join('');
     $('#realm-desc').innerHTML = REALMS.map(r => `<p>${esc(r[i][1])}</p>`).join('');
@@ -95,8 +95,8 @@
     $('#realm-type').textContent = r[i][0];
     const nameEl = $('#realm-name');
     nameEl.textContent = r[0];
-    // The realm names are Turkish, so uppercasing follows Turkish rules (EBEDİ NİZAM).
-    nameEl.lang = 'tr';
+    // The realm names are the game's own names, not Turkish words.
+    nameEl.lang = 'en';
     $$('#realm-desc > p').forEach((p, n) => p.classList.toggle('on', n === state.realm));
   }
 
