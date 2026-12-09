@@ -231,7 +231,7 @@
 
   // Form submissions are emailed to gesarentertainment@gmail.com via Web3Forms.
   // The access key is public by design (it only allows sending to the registered address).
-  const WEB3FORMS_KEY = 'e936a78e-01ae-4d6f-85fd-e691e0b77c64';
+  const WEB3FORMS_KEY = '49cd76b7-2c2a-41fa-8e75-6cb5f7e92ed0';
   async function sendToWeb3Forms(fields) {
     const res = await fetch('https://api.web3forms.com/submit', {
       method: 'POST',
