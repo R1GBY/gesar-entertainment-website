@@ -326,3 +326,15 @@ html[data-lang="en"] .tr, html[data-lang="tr"] .en { display: none !important; }
   .footer-bar { justify-content: center; text-align: center; }
   .footer-bar nav { justify-content: center; }
 }
+
+/* ---------- Gesar Entertainment's own colours: white box, red mark, black text (the brand cell and the footer) ---------- */
+.brand, .footer { --gesar-red: #B73631; --gesar-ink: #141210; background: #fff; }
+.brand { color: var(--gesar-red); }
+.brand:hover { color: var(--gesar-red); background: #F4F1EC; }
+.brand .brand-word, .footer .brand-word { color: var(--gesar-ink); }
+.footer { color: var(--gesar-ink); border-top: var(--line); }
+.footer-mark { color: var(--gesar-red); }
+.footer-bar { border-top: 1px solid #DDD6CC; }
+.footer a { color: var(--gesar-ink); }
+.footer a:hover { color: var(--gesar-red); }
+.footer :focus-visible, .brand:focus-visible { outline-color: var(--gesar-red); }
