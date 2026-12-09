@@ -45,7 +45,6 @@
   const TOPICS = { en: ['Press', 'Business', 'Jobs', 'Community'], tr: ['Basın', 'İş birliği', 'Kariyer', 'Topluluk'] };
   const channels = lang => [
     { k: lang === 'en' ? 'Email' : 'E-posta', lang, v: 'gesarentertainment@gmail.com', href: 'mailto:gesarentertainment@gmail.com' },
-    { k: 'Discord', lang: 'en', v: '[ Discord invite ]', href: '#' },
     { k: 'X', lang: 'en', v: '@bellumomnium_', href: 'https://x.com/bellumomnium_' },
     { k: 'Reddit', lang: 'en', v: 'r/BellumOmnium_TR', href: 'https://www.reddit.com/r/BellumOmnium_TR/' },
     { k: 'Steam', lang: 'en', v: lang === 'en' ? 'Store page coming soon' : 'Mağaza sayfası yakında', href: null },
