@@ -3,10 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gesar Entertainment — Bellum Omnium</title>
-<meta name="description" content="Bellum Omnium — a real-time-with-pause high-fantasy grand strategy game by Gesar Entertainment.">
-<link rel="preload" href="assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/instrument-serif-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<title>Bellum Omnium · Gesar Entertainment</title>
+<meta name="description" content="Bellum Omnium is a real-time-with-pause fantasy grand strategy game in development by Gesar Entertainment.">
+<meta name="theme-color" content="#2C1C0D">
+<link rel="preload" href="assets/fonts/alegreya-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-serif-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -14,8 +16,8 @@
 <div class="page">
 
 <header class="topbar">
-  <a href="#" class="brand" data-go="game" aria-label="Gesar Entertainment — home">
-    <svg viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><use href="#gesar-mark"></use></svg>
+  <a href="#" class="brand" data-go="game" aria-label="Gesar Entertainment, home">
+    <svg viewBox="0 0 640 640" width="34" height="34" aria-hidden="true"><use href="#gesar-mark"></use></svg>
     <span lang="en" class="brand-word"><b>Gesar</b> <span>Entertainment</span></span>
   </a>
   <nav aria-label="Primary" class="primary-nav">
@@ -35,57 +37,70 @@
 <!-- ============ GAME ============ -->
 <main data-view="game">
   <section class="hero">
-    <div class="hero-kicker"><span class="en"><span lang="en">Gesar Entertainment</span> presents</span><span class="tr"><span lang="en">Gesar Entertainment</span> sunar</span></div>
-    <h1 class="hero-logo"><img src="assets/bo-logotype-2k.jpg" alt="Bellum Omnium" width="2752" height="1536"></h1>
-    <div class="hero-body">
+    <div class="hero-panel">
+      <h1 class="hero-logo">
+        <img class="hero-emblem" src="assets/bellum-logo-3d.webp" alt="" width="360" height="478">
+        <img class="hero-name" src="assets/bellum-name.webp" alt="Bellum Omnium" width="720" height="330">
+      </h1>
       <p class="hero-tagline">
-        <span class="en">Rule a realm where statecraft, steel and sorcery collide.</span>
-        <span class="tr">Devlet aklının, çeliğin ve büyünün çarpıştığı bir krallığı yönetin.</span>
+        <span class="en">A fantasy grand strategy game, in development.</span>
+        <span class="tr">Geliştirilmekte olan bir fantastik büyük strateji oyunu.</span>
       </p>
+      <nav class="hero-menu" aria-label="On this page" data-t-aria="onThisPage">
+        <a href="#screenshots" data-scroll="screenshots"><span class="en">Screenshots</span><span class="tr">Ekran görüntüleri</span></a>
+        <a href="#about" data-scroll="about"><span class="en">About the game</span><span class="tr">Oyun hakkında</span></a>
+        <a href="#realms" data-scroll="realms"><span class="en">The realms</span><span class="tr">Krallıklar</span></a>
+        <a href="#newsletter" data-scroll="newsletter"><span class="en">Newsletter</span><span class="tr">Bülten</span></a>
+      </nav>
       <div class="hero-ctas">
-        <span class="btn btn-red btn-shadow is-soon" aria-disabled="true"><span class="en">Wishlist on <span lang="en">Steam</span></span><span class="tr"><span lang="en">Steam</span>'de istek listesi</span> <span class="soon-tag"><span class="en">Coming soon</span><span class="tr">Yakında</span></span></span>
-        <a href="https://www.reddit.com/r/BellumOmnium_TR/" target="_blank" rel="noopener" class="btn btn-ghost"><span class="en">Join us on <span lang="en">Reddit</span></span><span class="tr"><span lang="en">Reddit</span>'te bize katıl</span></a>
+        <span class="btn btn-red is-soon" aria-disabled="true"><span class="en">Wishlist on <span lang="en">Steam</span></span><span class="tr"><span lang="en">Steam</span>'de istek listesi</span> <span class="soon-tag"><span class="en">Coming soon</span><span class="tr">Yakında</span></span></span>
+        <a href="https://www.reddit.com/r/BellumOmnium_TR/" target="_blank" rel="noopener" class="btn"><span class="en">Join us on <span lang="en">Reddit</span></span><span class="tr"><span lang="en">Reddit</span>'te bize katıl</span></a>
       </div>
     </div>
-    <div class="hero-stripe" aria-hidden="true"></div>
+    <div class="hero-map">
+      <img src="assets/menu-map-1230.webp" srcset="assets/menu-map-760.webp 760w, assets/menu-map-1230.webp 1230w" sizes="(max-width: 900px) 100vw, 60vw" width="1230" height="1080" alt="" data-alt="heroMap">
+    </div>
   </section>
 
-  <section class="bordered">
-    <div class="eyebrow"><span><span class="en">The premise</span><span class="tr">Öncül</span></span><span lang="la">Bellum omnium contra omnes</span></div>
+  <section class="section" id="screenshots">
+    <header class="section-head">
+      <h2><span class="en">Screenshots</span><span class="tr">Ekran görüntüleri</span></h2>
+      <p><span class="en">In-game screenshots from the current build.</span><span class="tr">Güncel sürümden oyun içi ekran görüntüleri.</span></p>
+    </header>
+    <div class="shots" id="shots"></div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <header class="section-head">
+      <h2><span class="en">The war of all against all.</span><span class="tr">Herkesin herkese karşı savaşı.</span></h2>
+      <p lang="la">Bellum omnium contra omnes</p>
+    </header>
     <div class="about-grid">
-      <h2 data-reveal class="display-serif"><span class="en">The war of all <em>against all.</em></span><span class="tr">Herkesin herkese <em>karşı savaşı.</em></span></h2>
       <div data-reveal class="prose">
         <div class="en">
-          <p>Bellum Omnium is a grand strategy game set on Aldenmere, a hand-drawn continent cut off from the world by ocean. You rule a realm through its court, economy, faith and armies, while elves, dwarves, humans and stranger powers fight over the map.</p>
-          <p>It is built in the tradition of Europa Universalis, with magic woven into statecraft. Where the laws of nature tire, mages are born. States hunt them, bind them and send them to war beside their armies.</p>
-          <p>The elves once ruled the whole continent; now their empire is dwindling. Every realm, even at war, sends its envoys on the great pilgrimage to Henâru. No two campaigns write the same history.</p>
+          <p>Bellum Omnium is a grand strategy game set on Aldenmere, a continent cut off from the world by ocean. You rule a realm through its court, economy, faith and armies, while elves, dwarves, humans and stranger powers fight over the map.</p>
+          <p>It is in the tradition of Europa Universalis, with magic as a part of statecraft. Where the laws of nature tire, mages are born. States hunt them, bind them and send them to war beside their armies.</p>
+          <p>The elves once ruled the whole continent; now their empire is dwindling. Every realm, even at war, sends its envoys on the great pilgrimage to Henâru.</p>
         </div>
         <div class="tr" lang="tr">
-          <p>Bellum Omnium, okyanusla dünyadan kopmuş, elle çizilmiş Aldenmere kıtasında geçen bir büyük strateji oyunudur. Bir ülkeyi sarayı, ekonomisi, inancı ve ordularıyla yönetirken elfler, cüceler, insanlar ve daha tuhaf güçler harita için savaşır.</p>
-          <p>Europa Universalis geleneğinde inşa edildi ve büyü devlet yönetiminin içine işlendi. Doğa yasalarının yorulduğu yerlerde büyücüler doğar. Devletler onları arar, denetim altına alır ve ordularının yanında savaşa sürer.</p>
-          <p>Elfler bir zamanlar tüm kıtaya hükmediyordu; şimdi imparatorlukları eriyor. Her ülke, savaş hâlindeyken bile, elçilerini Henâru'ya, büyük hacca gönderir. Hiçbir sefer aynı tarihi yazmaz.</p>
+          <p>Bellum Omnium, okyanusla dünyadan kopmuş Aldenmere kıtasında geçen bir büyük strateji oyunudur. Bir ülkeyi sarayı, ekonomisi, inancı ve ordularıyla yönetirken elfler, cüceler, insanlar ve daha tuhaf güçler harita için savaşır.</p>
+          <p>Europa Universalis geleneğini izler; büyü, devlet yönetiminin bir parçasıdır. Doğa yasalarının yorulduğu yerlerde büyücüler doğar. Devletler onları arar, denetim altına alır ve ordularının yanında savaşa sürer.</p>
+          <p>Elfler bir zamanlar tüm kıtaya hükmediyordu; şimdi imparatorlukları eriyor. Her ülke, savaş hâlindeyken bile, elçilerini Henâru'ya, büyük hacca gönderir.</p>
         </div>
       </div>
+      <dl class="facts" id="facts"></dl>
     </div>
-    <div class="parallax parallax-about"><div data-parallax><img src="assets/ink-wanderer.png" alt="A lone wanderer on a snowy ridge above a misty plain" loading="lazy"></div></div>
-    <dl class="facts" id="facts"></dl>
   </section>
 
-  <section class="powers" id="powers"></section>
-
-  <section class="bordered">
-    <div class="eyebrow"><span><span class="en">Pillars</span><span class="tr">Sütunlar</span></span><span lang="la">Bellum Omnium</span></div>
-    <h2 data-reveal class="display-sans"><span class="en">Ten systems.<br>One realm.</span><span class="tr">On sistem.<br>Tek krallık.</span></h2>
-    <div id="features"></div>
-  </section>
-
-  <section class="realms-section">
-    <div class="eyebrow eyebrow-dark"><span><span class="en">The realms</span><span class="tr">Krallıklar</span></span><span><span class="en">Hover or tab to inspect</span><span class="tr">İncelemek için üzerine gelin</span></span></div>
-    <h2 data-reveal class="display-sans realms-title"><span class="en">Nine crowns.<br>One continent.</span><span class="tr">Dokuz taç.<br>Tek kıta.</span></h2>
+  <section class="section section-alt" id="realms">
+    <header class="section-head">
+      <h2><span class="en">The realms</span><span class="tr">Krallıklar</span></h2>
+    </header>
     <figure class="map-figure">
-      <img src="assets/aldenmere-map-2k.jpg" alt="Map of the continent of Aldenmere and the surrounding lands, showing the nine realms" loading="lazy">
+      <div class="frame"><img src="assets/shot-continent-1920.webp" srcset="assets/shot-continent-960.webp 960w, assets/shot-continent-1920.webp 1920w" sizes="(max-width: 1300px) 94vw, 1200px" width="1920" height="1080" alt="" data-alt="realmsMap" loading="lazy"></div>
       <figcaption><span class="map-name">Aldenmere</span><span class="map-sub"><span class="en">and the surrounding lands</span><span class="tr">ve çevresindeki topraklar</span></span></figcaption>
     </figure>
+    <p class="hint"><span class="en">Hover or tab to inspect</span><span class="tr">İncelemek için üzerine gelin</span></p>
     <div class="realms-grid">
       <ul class="realm-list" id="realm-list"></ul>
       <div class="realm-detail">
@@ -98,39 +113,23 @@
     </div>
   </section>
 
-  <section class="bordered">
-    <div class="eyebrow"><span><span class="en">From the war table</span><span class="tr">Savaş masasından</span></span><span><span class="en">Concept art</span><span class="tr">Konsept sanatı</span></span></div>
-    <div class="gallery">
-      <figure data-reveal class="wide">
-        <div class="frame frame-wide"><img src="assets/harbor-quay.png" alt="A crowded pilgrim harbour with a towering galleon" loading="lazy"></div>
-      </figure>
-      <figure data-reveal>
-        <div class="frame"><img src="assets/ink-red-forest.png" alt="Ink-wash river valley under crimson forests" loading="lazy"></div>
-      </figure>
-      <figure data-reveal>
-        <div class="frame"><img src="assets/ink-broadside.png" alt="A three-masted ship firing a broadside in smoke" loading="lazy"></div>
-      </figure>
-      <figure data-reveal>
-        <div class="frame"><img src="assets/beast-march.png" alt="A rider on a great shaggy beast crossing dry plains" loading="lazy"></div>
-      </figure>
-    </div>
-  </section>
-
-  <section class="bordered">
-    <div class="eyebrow eyebrow-pad"><span><span class="en">Roadmap</span><span class="tr">Yol haritası</span></span><span>Unity · EN / TR</span></div>
-    <div class="phases" id="phases"></div>
+  <section class="section" id="concept">
+    <header class="section-head">
+      <h2><span class="en">Concept art</span><span class="tr">Konsept sanatı</span></h2>
+    </header>
+    <div class="concept" id="concept-art"></div>
   </section>
 
   <section class="split">
     <div class="studio">
       <span class="label"><span class="en">The studio</span><span class="tr">Stüdyo</span></span>
-      <h2 class="studio-title">Realms that remember.</h2>
-      <p class="studio-copy"><span class="en"><span lang="en">Gesar Entertainment</span> is an independent studio building strategy games with long memories.</span><span class="tr"><span lang="en">Gesar Entertainment</span>, uzun hafızalı strateji oyunları geliştiren bağımsız bir stüdyodur.</span></p>
-      <div><a href="#team" data-go="team" class="btn btn-dark"><span class="en">Meet the team →</span><span class="tr">Ekiple tanışın →</span></a></div>
+      <h2 class="studio-title brand-word" lang="en"><b>Gesar</b> <span>Entertainment</span></h2>
+      <p class="studio-copy"><span class="en"><span lang="en">Gesar Entertainment</span> is an independent game studio. Bellum Omnium is its first game.</span><span class="tr"><span lang="en">Gesar Entertainment</span> bağımsız bir oyun stüdyosudur. Bellum Omnium stüdyonun ilk oyunudur.</span></p>
+      <div><a href="#team" data-go="team" class="btn"><span class="en">Meet the team →</span><span class="tr">Ekiple tanışın →</span></a></div>
     </div>
-    <div class="newsletter">
-      <span class="label"><span class="en">Dispatches</span><span class="tr">Bülten</span></span>
-      <h2 class="newsletter-title"><span class="en">Devlogs from the war table, straight to your inbox.</span><span class="tr">Savaş masasından geliştirici günlükleri, doğrudan <span style="white-space:nowrap">e-postanıza.</span></span></h2>
+    <div class="newsletter" id="newsletter">
+      <span class="label"><span class="en">Newsletter</span><span class="tr">Bülten</span></span>
+      <h2 class="newsletter-title"><span class="en">Get development updates by email.</span><span class="tr">Geliştirme haberlerini e-postayla alın.</span></h2>
       <form id="newsletter-form" class="nl-wrap">
         <div class="nl-form">
           <label for="nl-email" class="sr-only" data-t="email"></label>
@@ -142,7 +141,7 @@
           <input type="checkbox" name="consent" required>
           <span id="nl-consent-text"><span class="en">I agree to receive Bellum Omnium devlogs and news by email. I can unsubscribe at any time.</span><span class="tr">Bellum Omnium geliştirme günlüklerini ve haberlerini e-posta ile almayı kabul ediyorum. İstediğim zaman abonelikten çıkabilirim.</span></span>
         </label>
-        <p class="privacy-note"><span class="en">Your email is used only to send these dispatches. Signups reach our inbox through Web3Forms, whose servers are outside Turkey.</span><span class="tr">E-posta adresiniz yalnızca bu bültenleri göndermek için kullanılır. Kayıtlar, sunucuları Türkiye dışında bulunan Web3Forms aracılığıyla gelen kutumuza iletilir.</span></p>
+        <p class="privacy-note"><span class="en">Your email is used only to send this newsletter. Signups reach our inbox through Web3Forms, whose servers are outside Turkey.</span><span class="tr">E-posta adresiniz yalnızca bu bültenleri göndermek için kullanılır. Kayıtlar, sunucuları Türkiye dışında bulunan Web3Forms aracılığıyla gelen kutumuza iletilir.</span></p>
       </form>
       <p class="form-error" id="newsletter-error" role="alert" hidden data-t="subscribeError"></p>
       <p role="status" class="nl-done" id="newsletter-done" hidden data-t="subscribed"></p>
@@ -152,31 +151,28 @@
 
 <!-- ============ TEAM ============ -->
 <main data-view="team" hidden>
-  <section class="page-hero page-hero-red">
-    <div class="eyebrow eyebrow-light"><span lang="en">Gesar Entertainment</span><span lang="en">Realms That Remember</span></div>
-    <h1 class="page-title page-title-team"><span class="en">Team</span><span class="tr">Ekip</span></h1>
+  <section class="page-hero">
+    <div class="eyebrow"><span lang="en">Gesar Entertainment</span></div>
+    <h1 class="page-title"><span class="en">Team</span><span class="tr">Ekip</span></h1>
   </section>
-  <div class="parallax parallax-team"><div data-parallax><img src="assets/riders-mist.png" alt="Two riders meeting a veiled figure in a misty flooded forest" loading="lazy"></div></div>
   <section class="team-intro">
-    <h2 class="display-serif-sm"><span class="en">A small studio for <em>grand strategy.</em></span><span class="tr">Büyük strateji için <em>küçük bir stüdyo.</em></span></h2>
-    <div class="prose prose-sm">
-      <p><span class="en"><span lang="en">Gesar Entertainment</span> is an independent game studio. Our first title, Bellum Omnium, is a high-fantasy grand strategy game in development in Unity, with English and Turkish localisation.</span><span class="tr"><span lang="en">Gesar Entertainment</span> bağımsız bir oyun stüdyosudur. İlk oyunumuz Bellum Omnium, Unity ile geliştirilen, İngilizce ve Türkçe yerelleştirmeli bir fantastik büyük strateji oyunudur.</span></p>
+    <div class="prose">
+      <p><span class="en"><span lang="en">Gesar Entertainment</span> is an independent game studio. Our first title, Bellum Omnium, is a high-fantasy grand strategy game in development, in English and Turkish.</span><span class="tr"><span lang="en">Gesar Entertainment</span> bağımsız bir oyun stüdyosudur. İlk oyunumuz Bellum Omnium, geliştirilmekte olan, İngilizce ve Türkçe bir fantastik büyük strateji oyunudur.</span></p>
     </div>
   </section>
   <section class="team-grid" id="team-grid"></section>
   <section class="team-cta">
-    <p><span class="en">Love maps, ledgers and long campaigns? Write to us.</span><span class="tr">Haritaları, defterleri ve uzun seferleri mi seviyorsunuz? Bize yazın.</span></p>
-    <a href="#contact" data-go="contact" class="btn btn-red btn-shadow"><span class="en">Contact →</span><span class="tr">İletişim →</span></a>
+    <p><span class="en">Want to work with us? Write to us.</span><span class="tr">Bizimle çalışmak ister misiniz? Bize yazın.</span></p>
+    <a href="#contact" data-go="contact" class="btn btn-red"><span class="en">Contact →</span><span class="tr">İletişim →</span></a>
   </section>
 </main>
 
 <!-- ============ CONTACT ============ -->
 <main data-view="contact" hidden>
-  <section class="page-hero page-hero-dark">
-    <div class="eyebrow eyebrow-dark"><span lang="en">Gesar Entertainment</span><span><span class="en">Press · Business · Jobs · Community</span><span class="tr">Basın · İş · Kariyer · Topluluk</span></span></div>
-    <h1 class="page-title page-title-contact"><span class="en">Contact</span><span class="tr">İletişim</span><span class="dot">.</span></h1>
+  <section class="page-hero">
+    <div class="eyebrow"><span lang="en">Gesar Entertainment</span><span><span class="en">Press · Business · Jobs · Community</span><span class="tr">Basın · İş · Kariyer · Topluluk</span></span></div>
+    <h1 class="page-title"><span class="en">Contact</span><span class="tr">İletişim</span></h1>
   </section>
-  <div class="parallax parallax-contact"><div data-parallax><img src="assets/marsh-rider.png" alt="A rider and a great beast pausing at the edge of a marsh" loading="lazy"></div></div>
   <section class="contact-grid">
     <ul class="channels" id="channels"></ul>
     <div class="contact-form-wrap">
@@ -190,7 +186,7 @@
         <label><span data-t="message"></span><textarea required rows="6" name="message"></textarea></label>
         <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
         <p class="form-error" id="contact-error" role="alert" hidden data-t="sendError"></p>
-        <div><button type="submit" class="btn btn-red btn-shadow" id="contact-submit"><span data-t="send" id="contact-submit-label"></span> →</button></div>
+        <div><button type="submit" class="btn btn-red" id="contact-submit"><span data-t="send" id="contact-submit-label"></span> →</button></div>
         <p class="privacy-note"><span class="en">We use your name, email and message only to reply to you. Messages reach our inbox through Web3Forms, whose servers are outside Turkey.</span><span class="tr">Adınızı, e-postanızı ve mesajınızı yalnızca size yanıt vermek için kullanırız. Mesajlar, sunucuları Türkiye dışında bulunan Web3Forms aracılığıyla gelen kutumuza iletilir.</span></p>
       </form>
       <div role="status" class="sent" id="contact-sent" hidden>
@@ -203,11 +199,11 @@
 
 <footer class="footer">
   <div class="footer-mark">
-    <svg viewBox="-3 -3 106 106" aria-hidden="true"><circle cx="50" cy="50" r="53" fill="#fff"></circle><use href="#gesar-mark"></use></svg>
-    <span>Gesar</span>
+    <svg viewBox="0 0 640 640" aria-hidden="true"><use href="#gesar-mark"></use></svg>
+    <span lang="en" class="brand-word"><b>Gesar</b> <span>Entertainment</span></span>
   </div>
   <div class="footer-bar">
-    <span>© 2026 <span lang="en">Gesar Entertainment</span> — <span lang="en">Realms That Remember</span></span>
+    <span>© 2026 <span lang="en">Gesar Entertainment</span></span>
     <nav aria-label="Social">
       <span class="footer-soon"><span lang="en">Steam</span> <span class="en">(soon)</span><span class="tr">(yakında)</span></span>
       <a href="#" lang="en">Discord</a>
@@ -219,16 +215,22 @@
 </footer>
 </div>
 
+<!-- The Gesar mark, drawn in currentColor (gold on the dark plates). -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <clipPath id="gesar-clip"><circle cx="50" cy="50" r="45.7"></circle></clipPath>
-    <g id="gesar-mark">
-      <circle cx="50" cy="50" r="50" fill="#B5332E"></circle>
-      <circle cx="50" cy="50" r="48.5" fill="#fff"></circle>
-      <circle cx="50" cy="50" r="45.7" fill="#B5332E"></circle>
-      <g clip-path="url(#gesar-clip)" stroke="#fff" stroke-width="4" fill="none">
-        <path d="M48 3 L12.5 91"></path><path d="M52 3 L87.5 91"></path><path d="M50 3 V100"></path><path d="M0 42.1 H100"></path><path d="M0 54 H100"></path>
+    <mask id="gesar-cuts" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="640">
+      <circle cx="320" cy="320" r="254" fill="#fff"></circle>
+      <g stroke="#000" stroke-width="26">
+        <line x1="320" y1="40" x2="320" y2="600"></line>
+        <line x1="40" y1="277" x2="600" y2="277"></line>
+        <line x1="40" y1="343" x2="600" y2="343"></line>
+        <line x1="320" y1="66" x2="60" y2="636"></line>
+        <line x1="320" y1="66" x2="580" y2="636"></line>
       </g>
+    </mask>
+    <g id="gesar-mark">
+      <circle cx="320" cy="320" r="270" fill="none" stroke="currentColor" stroke-width="10"></circle>
+      <rect width="640" height="640" fill="currentColor" mask="url(#gesar-cuts)"></rect>
     </g>
   </defs>
 </svg>
