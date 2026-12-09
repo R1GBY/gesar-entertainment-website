@@ -46,7 +46,7 @@
   const channels = lang => [
     { k: lang === 'en' ? 'Email' : 'E-posta', lang, v: 'info@gesarentertainment.me', href: 'mailto:info@gesarentertainment.me' },
     { k: 'Discord', lang: 'en', v: '[ Discord invite ]', href: '#' },
-    { k: 'X', lang: 'en', v: '@GesarEnt', href: 'https://x.com/GesarEnt' },
+    { k: 'X', lang: 'en', v: '@bellumomnium_', href: 'https://x.com/bellumomnium_' },
     { k: 'Reddit', lang: 'en', v: 'r/BellumOmnium_TR', href: 'https://www.reddit.com/r/BellumOmnium_TR/' },
     { k: 'Steam', lang: 'en', v: lang === 'en' ? 'Store page coming soon' : 'Mağaza sayfası yakında', href: null },
     { k: 'LinkedIn', lang: 'en', v: 'gesar-entertainment', href: 'https://www.linkedin.com/company/gesar-entertainment' },
